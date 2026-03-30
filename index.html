@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>在宅ワーク適性診断 | あなたにピッタリの在宅ワークが見つかる</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: #fff;
+      color: #333;
+      max-width: 480px;
+      margin: 0 auto;
+      overflow-x: hidden;
+    }
+
+    /* ===== LP Section ===== */
+    .lp-section {
+      display: block;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #fdf2f4 0%, #fce4ec 50%, #f8bbd0 100%);
+      text-align: center;
+      padding: 40px 20px 30px;
+      position: relative;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #e91e63;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 20px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      letter-spacing: 1px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: #c2185b;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .hero-sub span {
+      font-size: 28px;
+      font-weight: 900;
+      color: #e91e63;
+    }
+
+    .hero-title {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1.3;
+      color: #333;
+      margin-bottom: 12px;
+    }
+
+    .hero-title em {
+      font-style: normal;
+      color: #e91e63;
+    }
+
+    .hero-desc {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .hero-illustration {
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .hero-illustration svg {
+      width: 100%;
+      height: auto;
+    }
+
+    /* CTA Button */
+    .cta-area {
+      padding: 30px 20px;
+      text-align: center;
+      background: #fff;
+    }
+
+    .cta-lead {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .cta-lead strong {
+      color: #e91e63;
+      font-weight: 700;
+    }
+
+    .cta-btn {
+      display: block;
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      background: linear-gradient(135deg, #ec407a, #d81b60);
+      color: #fff;
+      border: none;
+      border-radius: 60px;
+      font-size: 20px;
+      font-weight: 900;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(233, 30, 99, 0.35);
+      transition: all 0.3s ease;
+      position: relative;
+      letter-spacing: 2px;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(233, 30, 99, 0.45);
+    }
+
+    .cta-btn:active {
+      transform: translateY(0);
+    }
+
+    .cta-btn small {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      margin-bottom: 4px;
+      letter-spacing: 1px;
+    }
+
+    .cta-btn .arrow {
+      position: absolute;
+      right: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 20px;
+    }
+
+    /* Pulse animation */
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .cta-btn {
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    /* Features */
+    .features {
+      padding: 40px 20px;
+      background: #fdf2f4;
+    }
+
+    .features-title {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 900;
+      color: #333;
+      margin-bottom: 24px;
+    }
+
+    .features-title em {
+      font-style: normal;
+      color: #e91e63;
+    }
+
+    .feature-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .feature-card-num {
+      display: inline-block;
+      background: #e91e63;
+      color: #fff;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 28px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .feature-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    .feature-card p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* Result Types Preview */
+    .types-preview {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .types-preview-title {
+      font-size: 18px;
+      font-weight: 900;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .types-preview-sub {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 24px;
+    }
+
+    .type-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .type-tag {
+      background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+      color: #c2185b;
+      padding: 10px 18px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* Trust Section */
+    .trust {
+      padding: 30px 20px;
+      background: #fdf2f4;
+      text-align: center;
+    }
+
+    .trust-stats {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .trust-stat {
+      text-align: center;
+    }
+
+    .trust-stat .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #e91e63;
+    }
+
+    .trust-stat .num span {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .trust-stat .label {
+      font-size: 11px;
+      color: #888;
+      margin-top: 4px;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 24px 20px;
+      text-align: center;
+      background: #f5f5f5;
+      font-size: 11px;
+      color: #aaa;
+    }
+
+    /* ===== Quiz Section ===== */
+    .quiz-section {
+      display: none;
+      padding: 0 0 40px;
+      min-height: 100vh;
+    }
+
+    .quiz-header {
+      background: linear-gradient(135deg, #ec407a, #d81b60);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .quiz-header-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .progress-bar {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      height: 8px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      background: #fff;
+      height: 100%;
+      border-radius: 10px;
+      transition: width 0.4s ease;
+      width: 0%;
+    }
+
+    .progress-text {
+      font-size: 12px;
+      margin-top: 6px;
+      opacity: 0.8;
+    }
+
+    .question-container {
+      padding: 30px 20px;
+    }
+
+    .question-num {
+      display: inline-block;
+      background: #fce4ec;
+      color: #e91e63;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    .question-text {
+      font-size: 20px;
+      font-weight: 900;
+      color: #333;
+      margin-bottom: 24px;
+      line-height: 1.4;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+      background: #fff;
+      border: 2px solid #f0f0f0;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    .option-btn:hover {
+      border-color: #f48fb1;
+      background: #fdf2f4;
+    }
+
+    .option-btn:active,
+    .option-btn.selected {
+      border-color: #e91e63;
+      background: #fce4ec;
+      color: #c2185b;
+      font-weight: 700;
+    }
+
+    /* Fade animation */
+    .fade-in {
+      animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== Result Section ===== */
+    .result-section {
+      display: none;
+      padding: 0 0 40px;
+      min-height: 100vh;
+    }
+
+    .result-header {
+      background: linear-gradient(135deg, #ec407a, #d81b60);
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .result-header small {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .result-header h2 {
+      font-size: 24px;
+      font-weight: 900;
+      margin-top: 8px;
+    }
+
+    .result-body {
+      padding: 24px 20px;
+    }
+
+    .result-type-card {
+      background: linear-gradient(135deg, #fdf2f4, #fce4ec);
+      border-radius: 20px;
+      padding: 30px 24px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .result-icon {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+
+    .result-type-name {
+      font-size: 24px;
+      font-weight: 900;
+      color: #c2185b;
+      margin-bottom: 8px;
+    }
+
+    .result-type-sub {
+      font-size: 14px;
+      color: #888;
+    }
+
+    .result-desc {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .result-desc h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #e91e63;
+      margin-bottom: 12px;
+    }
+
+    .result-desc p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    .result-desc ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .result-desc ul li {
+      font-size: 14px;
+      color: #555;
+      padding: 6px 0;
+      border-bottom: 1px solid #f5f5f5;
+    }
+
+    .result-desc ul li:before {
+      content: "✓ ";
+      color: #e91e63;
+      font-weight: 700;
+    }
+
+    .result-match {
+      text-align: center;
+      margin: 24px 0;
+    }
+
+    .result-match-label {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .result-match-bar {
+      background: #f0f0f0;
+      border-radius: 10px;
+      height: 12px;
+      overflow: hidden;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+
+    .result-match-fill {
+      background: linear-gradient(90deg, #ec407a, #e91e63);
+      height: 100%;
+      border-radius: 10px;
+      transition: width 1s ease;
+    }
+
+    .result-match-num {
+      font-size: 32px;
+      font-weight: 900;
+      color: #e91e63;
+      margin-top: 8px;
+    }
+
+    .result-match-num span {
+      font-size: 16px;
+    }
+
+    .retry-btn {
+      display: block;
+      width: 100%;
+      max-width: 300px;
+      margin: 30px auto 0;
+      padding: 16px;
+      background: #fff;
+      border: 2px solid #e91e63;
+      border-radius: 60px;
+      color: #e91e63;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'Noto Sans JP', sans-serif;
+      transition: all 0.3s ease;
+    }
+
+    .retry-btn:hover {
+      background: #fce4ec;
+    }
+
+    /* Share buttons */
+    .share-area {
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    .share-area p {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 12px;
+    }
+
+    .share-btns {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .share-btn {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      color: #fff;
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    .share-btn.twitter { background: #1da1f2; }
+    .share-btn.line { background: #06c755; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== LP Section ===== -->
+  <div class="lp-section" id="lpSection">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-badge">完全無料・たった1分</div>
+      <p class="hero-sub">子育てしながらでも始められる！</p>
+      <h1 class="hero-title">在宅ワーク<br><em>適性診断</em></h1>
+      <p class="hero-desc">あなたの性格・ライフスタイルから<br>ピッタリの在宅ワークが見つかる！<br><strong style="color:#c2185b">スキマ時間を収入に変えよう</strong></p>
+
+      <!-- Simple SVG illustration -->
+      <div class="hero-illustration">
+        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Desk -->
+          <rect x="80" y="130" width="160" height="8" rx="4" fill="#f48fb1"/>
+          <rect x="95" y="138" width="8" height="50" rx="2" fill="#ec407a"/>
+          <rect x="217" y="138" width="8" height="50" rx="2" fill="#ec407a"/>
+          <!-- Laptop -->
+          <rect x="120" y="95" width="80" height="55" rx="6" fill="#333"/>
+          <rect x="125" y="100" width="70" height="40" rx="3" fill="#e3f2fd"/>
+          <!-- Screen content -->
+          <rect x="132" y="108" width="30" height="3" rx="1" fill="#90caf9"/>
+          <rect x="132" y="115" width="50" height="3" rx="1" fill="#bbdefb"/>
+          <rect x="132" y="122" width="40" height="3" rx="1" fill="#bbdefb"/>
+          <rect x="132" y="129" width="45" height="3" rx="1" fill="#bbdefb"/>
+          <!-- Laptop base -->
+          <rect x="110" y="150" width="100" height="6" rx="3" fill="#555"/>
+          <!-- Person -->
+          <circle cx="160" cy="55" r="20" fill="#ffcc80"/>
+          <!-- Hair -->
+          <path d="M140 50 Q140 30 160 28 Q180 30 180 50" fill="#5d4037"/>
+          <path d="M138 50 Q140 58 145 55" fill="#5d4037"/>
+          <path d="M182 50 Q180 58 175 55" fill="#5d4037"/>
+          <!-- Face -->
+          <circle cx="153" cy="55" r="2" fill="#333"/>
+          <circle cx="167" cy="55" r="2" fill="#333"/>
+          <path d="M155 62 Q160 66 165 62" stroke="#e91e63" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <!-- Body -->
+          <path d="M145 75 Q160 80 175 75 L178 130 H142 Z" fill="#f48fb1"/>
+          <!-- Arms -->
+          <path d="M145 85 Q130 95 128 120" stroke="#ffcc80" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <path d="M175 85 Q190 95 192 120" stroke="#ffcc80" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <!-- Coffee -->
+          <rect x="50" y="120" width="18" height="20" rx="3" fill="#fff" stroke="#f48fb1" stroke-width="2"/>
+          <path d="M68 126 Q75 126 75 132 Q75 138 68 138" stroke="#f48fb1" stroke-width="2" fill="none"/>
+          <!-- Steam -->
+          <path d="M55 115 Q57 108 55 102" stroke="#ccc" stroke-width="1.5" fill="none"/>
+          <path d="M62 115 Q64 106 62 100" stroke="#ccc" stroke-width="1.5" fill="none"/>
+          <!-- Plant -->
+          <rect x="250" y="110" width="16" height="20" rx="3" fill="#a5d6a7"/>
+          <circle cx="255" cy="100" r="10" fill="#66bb6a"/>
+          <circle cx="263" cy="105" r="8" fill="#81c784"/>
+          <circle cx="250" cy="107" r="7" fill="#4caf50"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-area">
+      <p class="cta-lead">＼ 子育て中のあなたの<strong>性格・特性</strong>から診断！ ／</p>
+      <button class="cta-btn" onclick="startQuiz()">
+        <small>今すぐ無料で</small>
+        診断START!
+        <span class="arrow">→</span>
+      </button>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+      <h2 class="features-title">この診断で<em>わかること</em></h2>
+      <div class="feature-card">
+        <div class="feature-card-num">1</div>
+        <h3>あなたに向いている在宅ワークのタイプ</h3>
+        <p>性格やライフスタイルから、5つのタイプの中からあなたにピッタリの在宅ワークを見つけます。</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card-num">2</div>
+        <h3>子育て中でも始められる職種</h3>
+        <p>お子さんのお昼寝中やスキマ時間でも取り組める、具体的なお仕事を提案します。</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card-num">3</div>
+        <h3>あなたの強みと活かし方</h3>
+        <p>育児で培ったスキルも立派な強み。在宅ワークで活かせるポイントをお伝えします。</p>
+      </div>
+    </div>
+
+    <!-- Type Tags -->
+    <div class="types-preview">
+      <h2 class="types-preview-title">診断結果は全5タイプ</h2>
+      <p class="types-preview-sub">あなたはどのタイプ？</p>
+      <div class="type-tags">
+        <div class="type-tag">クリエイティブ型</div>
+        <div class="type-tag">ライティング型</div>
+        <div class="type-tag">テック型</div>
+        <div class="type-tag">サポート型</div>
+        <div class="type-tag">コンサル型</div>
+      </div>
+    </div>
+
+    <!-- Trust -->
+    <div class="trust">
+      <div class="trust-stats">
+        <div class="trust-stat">
+          <div class="num">10,000<span>人+</span></div>
+          <div class="label">診断実績</div>
+        </div>
+        <div class="trust-stat">
+          <div class="num">98<span>%</span></div>
+          <div class="label">満足度</div>
+        </div>
+        <div class="trust-stat">
+          <div class="num">1<span>分</span></div>
+          <div class="label">所要時間</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA 2 -->
+    <div class="cta-area">
+      <button class="cta-btn" onclick="startQuiz()">
+        <small>今すぐ無料で</small>
+        診断START!
+        <span class="arrow">→</span>
+      </button>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>&copy; 2026 在宅ワーク適性診断</p>
+    </div>
+  </div>
+
+  <!-- ===== Quiz Section ===== -->
+  <div class="quiz-section" id="quizSection">
+    <div class="quiz-header">
+      <div class="quiz-header-title">在宅ワーク適性診断</div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-text" id="progressText">1 / 10</div>
+    </div>
+    <div class="question-container" id="questionContainer">
+      <!-- Questions loaded by JS -->
+    </div>
+  </div>
+
+  <!-- ===== Result Section ===== -->
+  <div class="result-section" id="resultSection">
+    <div class="result-header">
+      <small>あなたの診断結果</small>
+      <h2>在宅ワーク適性タイプ</h2>
+    </div>
+    <div class="result-body" id="resultBody">
+      <!-- Result loaded by JS -->
+    </div>
+  </div>
+
+  <script>
+    // ===== Questions =====
+    const questions = [
+      {
+        text: "カフェで注文するなら、直感でどれ？",
+        options: [
+          { text: "見た目がかわいいラテアート", types: { creative: 3, writing: 1 } },
+          { text: "読書が捗るホットティー", types: { writing: 3, consulting: 1 } },
+          { text: "作業効率MAXのブラックコーヒー", types: { tech: 3, creative: 1 } },
+          { text: "みんなでシェアできるポットティー", types: { support: 3, consulting: 1 } }
+        ]
+      },
+      {
+        text: "子どもが寝た後のゴールデンタイム。何する？",
+        options: [
+          { text: "Instagramを眺めてインスピレーション充電", types: { creative: 3, writing: 1 } },
+          { text: "気になってたドラマや本の世界に浸る", types: { writing: 3, support: 1 } },
+          { text: "スマホの便利アプリやガジェット研究", types: { tech: 3, consulting: 1 } },
+          { text: "明日の段取りや家計簿をチェック", types: { support: 3, writing: 1 } }
+        ]
+      },
+      {
+        text: "ママ友から「すごいね！」と言われるのは？",
+        options: [
+          { text: "写真の撮り方やお弁当の盛り付け", types: { creative: 3, tech: 1 } },
+          { text: "LINEの文章がわかりやすくて丁寧", types: { writing: 3, consulting: 1 } },
+          { text: "スマホやアプリの使いこなし力", types: { tech: 2, consulting: 2 } },
+          { text: "気配りや段取りの良さ", types: { support: 3, consulting: 1 } }
+        ]
+      },
+      {
+        text: "もしタイムマシンがあったら？",
+        options: [
+          { text: "未来のおしゃれなデザインを見に行く", types: { creative: 3, writing: 1 } },
+          { text: "歴史上の人物に会ってインタビューする", types: { writing: 3, tech: 1 } },
+          { text: "未来のテクノロジーを体験しに行く", types: { tech: 3, creative: 1 } },
+          { text: "家族の未来を確認して安心したい", types: { support: 3, consulting: 1 } }
+        ]
+      },
+      {
+        text: "生まれ変わるなら、どんな動物？",
+        options: [
+          { text: "自由に空を飛べる蝶々", types: { creative: 3, tech: 1 } },
+          { text: "賢くて知的なフクロウ", types: { writing: 3, consulting: 1 } },
+          { text: "器用に道具を使うカラス", types: { tech: 3, support: 1 } },
+          { text: "群れを守るやさしいイルカ", types: { support: 2, consulting: 2 } }
+        ]
+      },
+      {
+        text: "宝くじが当たったら、最初にすることは？",
+        options: [
+          { text: "おしゃれなアトリエ付きの家を建てる", types: { creative: 3, writing: 1 } },
+          { text: "世界中を旅して本を書く", types: { writing: 2, consulting: 2 } },
+          { text: "最新ガジェットを全部揃える", types: { tech: 3, consulting: 1 } },
+          { text: "家族や周りの人のために使う", types: { support: 3, creative: 1 } }
+        ]
+      },
+      {
+        text: "友達のLINEグループでの立ち位置は？",
+        options: [
+          { text: "かわいいスタンプや画像を送る担当", types: { creative: 3, tech: 1 } },
+          { text: "長文で丁寧に返信するタイプ", types: { writing: 3, consulting: 1 } },
+          { text: "お店や場所をサクッと調べてリンクを貼る", types: { tech: 3, writing: 1 } },
+          { text: "日程調整や全員への連絡をまとめる", types: { support: 2, consulting: 2 } }
+        ]
+      },
+      {
+        text: "子どもの誕生日パーティー、あなたが張り切るのは？",
+        options: [
+          { text: "飾り付けやケーキのデコレーション", types: { creative: 3, support: 1 } },
+          { text: "招待状のメッセージを考える", types: { writing: 3, consulting: 1 } },
+          { text: "写真・動画撮影とアルバム作り", types: { tech: 2, creative: 2 } },
+          { text: "招待リストや買い出しリストの管理", types: { support: 3, writing: 1 } }
+        ]
+      },
+      {
+        text: "魔法が1つだけ使えるとしたら？",
+        options: [
+          { text: "触れたものを美しくする魔法", types: { creative: 3, writing: 1 } },
+          { text: "人の心が読める魔法", types: { writing: 3, tech: 1 } },
+          { text: "時間を止められる魔法", types: { tech: 2, consulting: 2 } },
+          { text: "大切な人を癒せる魔法", types: { support: 3, consulting: 1 } }
+        ]
+      },
+      {
+        text: "自分を色にたとえると？",
+        options: [
+          { text: "オレンジ — 明るくて個性的", types: { creative: 3, writing: 1 } },
+          { text: "ブルー — 知的で落ち着いている", types: { writing: 3, creative: 1 } },
+          { text: "グリーン — 冷静で合理的", types: { tech: 3, consulting: 1 } },
+          { text: "ピンク — あたたかくて思いやりがある", types: { support: 2, consulting: 2 } }
+        ]
+      },
+      {
+        text: "前の職場や今のパートで「これは得意だった」と思うのは？",
+        options: [
+          { text: "資料やPOPを作るのが早くてキレイだった", types: { creative: 3, tech: 1 } },
+          { text: "報告書やメールの文面を任されていた", types: { writing: 3, consulting: 1 } },
+          { text: "Excelやシステム操作が周りより得意だった", types: { tech: 3, support: 1 } },
+          { text: "電話対応やお客様対応で褒められた", types: { support: 3, consulting: 1 } }
+        ]
+      },
+      {
+        text: "在宅ワークでいちばん大事にしたい条件は？",
+        options: [
+          { text: "自分のセンスや個性を活かせること", types: { creative: 3, writing: 1 } },
+          { text: "納期さえ守れば作業時間は自由なこと", types: { writing: 3, tech: 1 } },
+          { text: "スキルが積み上がって単価が上がること", types: { tech: 2, consulting: 2 } },
+          { text: "マニュアルがあって安心して取り組めること", types: { support: 3, writing: 1 } }
+        ]
+      },
+      {
+        text: "月にいくらくらい稼げたら嬉しい？",
+        options: [
+          { text: "好きなことで月3〜5万円でも十分嬉しい", types: { creative: 3, support: 1 } },
+          { text: "コツコツ続けて月5〜10万円を目指したい", types: { writing: 3, support: 1 } },
+          { text: "スキルを身につけて月15万円以上を狙いたい", types: { tech: 3, consulting: 1 } },
+          { text: "まずは月1〜3万円から確実に稼ぎたい", types: { support: 2, consulting: 2 } }
+        ]
+      },
+      {
+        text: "もし在宅ワークを始めるなら、何が一番不安？",
+        options: [
+          { text: "自分のスキルで本当に通用するか不安", types: { creative: 2, writing: 2 } },
+          { text: "仕事の取り方や営業がわからない", types: { writing: 2, consulting: 2 } },
+          { text: "パソコンやツールを使いこなせるか心配", types: { support: 3, creative: 1 } },
+          { text: "子どもの急な体調不良で迷惑をかけないか", types: { support: 2, tech: 2 } }
+        ]
+      },
+      {
+        text: "作業するならどの時間帯がいちばん集中できそう？",
+        options: [
+          { text: "子どもが園や学校に行っている午前中", types: { creative: 2, writing: 2 } },
+          { text: "お昼寝してくれている1〜2時間", types: { support: 2, creative: 2 } },
+          { text: "子どもが寝た後の夜21時〜", types: { tech: 2, writing: 2 } },
+          { text: "土日にパートナーに預けてまとめて作業", types: { consulting: 2, tech: 2 } }
+        ]
+      }
+    ];
+
+    // ===== Result Types =====
+    const resultTypes = {
+      creative: {
+        icon: "🎨",
+        name: "クリエイティブ型",
+        subtitle: "感性を活かすクリエイター",
+        description: "あなたは豊かな感性と「かわいい」「きれい」を形にする才能の持ち主。お弁当の盛り付けやお部屋のインテリアにもセンスが光るあなたは、それをそのままお仕事にできるタイプです。",
+        jobs: ["Canvaでバナー・チラシ制作", "Instagramの投稿デザイン代行", "ハンドメイド作品のネット販売", "写真加工・画像編集", "LINEリッチメニューの制作"],
+        strengths: ["日常を彩るセンスと美意識", "子どもの行事で鍛えた制作力", "「かわいい」を見つける感度", "手先の器用さと丁寧さ"],
+        advice: "お子さんのお昼寝中にCanvaで練習するところから始めてみて。まずはママ友のSNS投稿やチラシを作ってあげると実績になります。1件500円からでもOK！"
+      },
+      writing: {
+        icon: "✍️",
+        name: "ライティング型",
+        subtitle: "言葉で想いを届けるライター",
+        description: "あなたは読む力と書く力のバランスが取れた文章の達人。LINEの返信が丁寧だったり、日記や手紙を書くのが好きだったり——その「伝える力」は立派なスキルです。",
+        jobs: ["Webライター", "ブログ・アフィリエイト運営", "商品レビュー・口コミライター", "noteでの有料記事販売", "YouTubeの台本作成"],
+        strengths: ["わかりやすく伝える文章力", "子育て経験を活かしたリアルな視点", "コツコツ続けられる忍耐力", "共感を生む表現力"],
+        advice: "まずはnoteやブログで子育て日記を書いてみるのがおすすめ。慣れてきたらクラウドワークスで「子育て系記事」の案件を探してみて。1記事1,000円〜始められます。"
+      },
+      tech: {
+        icon: "💻",
+        name: "テック型",
+        subtitle: "効率化が得意なデジタルママ",
+        description: "あなたは「もっと楽にできないかな？」と考えるのが得意な効率化の達人。スマホやアプリを使いこなすあなたには、テクノロジーを活かした在宅ワークがピッタリです。",
+        jobs: ["Web制作（HTML/CSS）", "ECサイトの商品登録・運営", "Excelやスプレッドシートでのデータ整理", "SNSの分析・レポート作成", "Notionやツールの導入サポート"],
+        strengths: ["新しいツールへの順応力", "「仕組みで解決する」思考力", "調べて自力で解決する力", "効率化・時短のセンス"],
+        advice: "まずはProgateやYouTubeでHTML/CSSを触ってみて。子どもが寝た後の1時間でOK。3ヶ月後にはLPが1枚作れるようになって、案件単価は3〜5万円が目指せます。"
+      },
+      support: {
+        icon: "🤝",
+        name: "サポート型",
+        subtitle: "頼れる縁の下の力持ち",
+        description: "あなたは気配り上手で、周りの人が何を求めているかを察知する力があります。育児で鍛えたマルチタスク力と段取り力は、そのまま在宅ワークの即戦力です。",
+        jobs: ["オンライン秘書・事務代行", "カスタマーサポート（チャット対応）", "スケジュール管理・予約代行", "データ入力・リスト作成", "経理・請求書作成サポート"],
+        strengths: ["育児で培ったマルチタスク力", "相手の気持ちに寄り添う力", "正確で丁寧な作業力", "スケジュール管理の上手さ"],
+        advice: "オンライン秘書は未経験から始めやすく、時給1,000〜1,500円が相場。まずはフジ子さんやクラウドワークスで案件を探してみて。Googleカレンダーやスプレッドシートが使えると即採用されやすいです。"
+      },
+      consulting: {
+        icon: "📊",
+        name: "コンサル型",
+        subtitle: "経験を活かすアドバイザー",
+        description: "あなたは人の話をじっくり聞いて的確なアドバイスができる頼れる存在。前職での経験や子育ての知恵など、あなたの「当たり前」が誰かの「欲しかった答え」になります。",
+        jobs: ["ココナラでお悩み相談", "ストアカでオンライン講師", "子育て・教育系コーチング", "前職の経験を活かした業務アドバイス", "SNS運用コンサルタント"],
+        strengths: ["経験に裏打ちされた説得力", "相手に合わせた伝え方ができる力", "課題を整理して解決に導く力", "信頼される人柄と安定感"],
+        advice: "まずはココナラで「お悩み相談」や「前職の経験を活かしたアドバイス」を出品してみて。最初は500円でもOK、レビューが貯まると自然に単価が上がります。"
+      }
+    };
+
+    // ===== State =====
+    let currentQuestion = 0;
+    let scores = { creative: 0, writing: 0, tech: 0, support: 0, consulting: 0 };
+
+    // ===== Functions =====
+    function startQuiz() {
+      document.getElementById('lpSection').style.display = 'none';
+      document.getElementById('quizSection').style.display = 'block';
+      window.scrollTo(0, 0);
+      currentQuestion = 0;
+      scores = { creative: 0, writing: 0, tech: 0, support: 0, consulting: 0 };
+      showQuestion();
+    }
+
+    function showQuestion() {
+      const q = questions[currentQuestion];
+      const container = document.getElementById('questionContainer');
+
+      // Update progress
+      document.getElementById('progressFill').style.width = ((currentQuestion) / questions.length * 100) + '%';
+      document.getElementById('progressText').textContent = `${currentQuestion + 1} / ${questions.length}`;
+
+      container.innerHTML = `
+        <div class="fade-in">
+          <div class="question-num">Q${currentQuestion + 1}</div>
+          <h2 class="question-text">${q.text}</h2>
+          <div class="options">
+            ${q.options.map((opt, i) => `
+              <button class="option-btn" onclick="selectOption(${i})">${opt.text}</button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function selectOption(index) {
+      const q = questions[currentQuestion];
+      const selected = q.options[index];
+
+      // Add scores
+      for (const [type, score] of Object.entries(selected.types)) {
+        scores[type] += score;
+      }
+
+      // Highlight selected
+      const btns = document.querySelectorAll('.option-btn');
+      btns[index].classList.add('selected');
+
+      // Next question or result
+      setTimeout(() => {
+        currentQuestion++;
+        if (currentQuestion < questions.length) {
+          showQuestion();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          showResult();
+        }
+      }, 400);
+    }
+
+    function showResult() {
+      document.getElementById('quizSection').style.display = 'none';
+      document.getElementById('resultSection').style.display = 'block';
+      window.scrollTo(0, 0);
+
+      // Find top type
+      const topType = Object.entries(scores).sort((a, b) => b[1] - a[1])[0][0];
+      const result = resultTypes[topType];
+      const maxPossible = questions.length * 3;
+      const matchPercent = Math.min(Math.round((scores[topType] / maxPossible) * 100 + 20), 98);
+
+      const body = document.getElementById('resultBody');
+      body.innerHTML = `
+        <div class="fade-in">
+          <div class="result-type-card">
+            <div class="result-icon">${result.icon}</div>
+            <div class="result-type-name">${result.name}</div>
+            <div class="result-type-sub">${result.subtitle}</div>
+          </div>
+
+          <div class="result-match">
+            <div class="result-match-label">あなたとの相性</div>
+            <div class="result-match-bar">
+              <div class="result-match-fill" id="matchFill" style="width: 0%"></div>
+            </div>
+            <div class="result-match-num">${matchPercent}<span>%</span></div>
+          </div>
+
+          <div class="result-desc">
+            <h3>あなたのタイプ</h3>
+            <p>${result.description}</p>
+          </div>
+
+          <div class="result-desc">
+            <h3>おすすめの在宅ワーク</h3>
+            <ul>
+              ${result.jobs.map(j => `<li>${j}</li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="result-desc">
+            <h3>あなたの強み</h3>
+            <ul>
+              ${result.strengths.map(s => `<li>${s}</li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="result-desc">
+            <h3>はじめの一歩アドバイス</h3>
+            <p>${result.advice}</p>
+          </div>
+
+          <div class="share-area">
+            <p>結果をシェアしよう</p>
+            <div class="share-btns">
+              <button class="share-btn twitter" onclick="shareTwitter('${result.name}')">X でシェア</button>
+              <button class="share-btn line" onclick="shareLine('${result.name}')">LINE でシェア</button>
+            </div>
+          </div>
+
+          <button class="retry-btn" onclick="retry()">もう一度診断する</button>
+        </div>
+      `;
+
+      // Animate match bar
+      setTimeout(() => {
+        document.getElementById('matchFill').style.width = matchPercent + '%';
+      }, 300);
+    }
+
+    function retry() {
+      document.getElementById('resultSection').style.display = 'none';
+      document.getElementById('lpSection').style.display = 'block';
+      window.scrollTo(0, 0);
+    }
+
+    function shareTwitter(typeName) {
+      const text = encodeURIComponent(`在宅ワーク適性診断の結果は「${typeName}」でした！あなたも診断してみてね`);
+      window.open(`https://twitter.com/intent/tweet?text=${text}`, '_blank');
+    }
+
+    function shareLine(typeName) {
+      const text = encodeURIComponent(`在宅ワーク適性診断の結果は「${typeName}」でした！`);
+      window.open(`https://social-plugins.line.me/lineit/share?text=${text}`, '_blank');
+    }
+  </script>
+</body>
+</html>
